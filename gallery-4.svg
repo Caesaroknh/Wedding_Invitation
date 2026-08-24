@@ -1,0 +1,22 @@
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a0d17"/>
+      <stop offset="55%" stop-color="#1b1512"/>
+      <stop offset="100%" stop-color="#120d0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <rect x="14" y="14" width="872" height="872" fill="none" stroke="#c9a24b" stroke-width="1.5" opacity="0.55"/>
+  <path d="M14,14 L44,14 M14,14 L14,44" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <path d="M886,14 L856,14 M886,14 L886,44" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <path d="M14,886 L44,886 M14,886 L14,856" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <path d="M886,886 L856,886 M886,886 L886,856" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <g transform="translate(450.0,363.6)" opacity="0.75">
+    <path d="M-144.0,72.0 L-144.0,-28.8 L-72.0,-86.39999999999999 L72.0,-86.39999999999999 L144.0,-28.8 L144.0,72.0 Z"
+          fill="none" stroke="#c9a24b" stroke-width="2"/>
+    <circle cx="0" cy="14.4" r="50.4" fill="none" stroke="#c9a24b" stroke-width="2"/>
+  </g>
+  <text x="450.0" y="579.6" text-anchor="middle" font-family="Georgia, serif" font-size="46.8" fill="#e8c77e" letter-spacing="1">GALERI</text>
+  <text x="450.0" y="647.1" text-anchor="middle" font-family="Georgia, serif" font-size="32.4" fill="#c9b79a" opacity="0.8">FOTO 4</text>
+</svg>
