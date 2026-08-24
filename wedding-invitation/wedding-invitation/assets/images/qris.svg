@@ -1,0 +1,22 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a0d17"/>
+      <stop offset="55%" stop-color="#1b1512"/>
+      <stop offset="100%" stop-color="#120d0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect x="14" y="14" width="572" height="572" fill="none" stroke="#c9a24b" stroke-width="1.5" opacity="0.55"/>
+  <path d="M14,14 L44,14 M14,14 L14,44" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <path d="M586,14 L556,14 M586,14 L586,44" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <path d="M14,586 L44,586 M14,586 L14,556" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <path d="M586,586 L556,586 M586,586 L586,556" stroke="#e8c77e" stroke-width="2" fill="none"/>
+  <g transform="translate(300.0,242.4)" opacity="0.75">
+    <path d="M-96.0,48.0 L-96.0,-19.200000000000003 L-48.0,-57.599999999999994 L48.0,-57.599999999999994 L96.0,-19.200000000000003 L96.0,48.0 Z"
+          fill="none" stroke="#c9a24b" stroke-width="2"/>
+    <circle cx="0" cy="9.600000000000001" r="33.599999999999994" fill="none" stroke="#c9a24b" stroke-width="2"/>
+  </g>
+  <text x="300.0" y="386.4" text-anchor="middle" font-family="Georgia, serif" font-size="31.2" fill="#e8c77e" letter-spacing="1">QRIS</text>
+  <text x="300.0" y="431.4" text-anchor="middle" font-family="Georgia, serif" font-size="21.599999999999998" fill="#c9b79a" opacity="0.8">SCAN UNTUK HADIAH</text>
+</svg>
